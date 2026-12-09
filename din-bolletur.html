@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Din bolletur | Bollepas</title>
+
+    <!-- Henter designet fra vores CSS-fil. -->
+    <link rel="stylesheet" href="din-bolletur.css">
+</head>
+
+<body>
+<div class="side">
+    <!-- Sidens navn, overskrift og den bydel, vi tester med. -->
+    <header>
+        <p class="logo">Bollepas</p>
+        <h1>Din bolletur</h1>
+        <p class="bydel">Bydel: <strong>Nørrebro</strong></p>
+    </header>
+
+    <main>
+        <!-- for passer til menuens id, så teksten hører til menuen. -->
+        <label for="makspris">Makspris pr. bolle</label>
+        <select id="makspris">
+            <option value="30">30 kr.</option>
+            <option value="35">35 kr.</option>
+            <option value="40">40 kr.</option>
+            <option value="45" selected>45 kr.</option>
+        </select>
+
+        <!-- Tegningen ligger i samme mappe som denne HTML-fil. -->
+        <img id="rute" class="rute-billede"
+             src="bolletur-rute.png" alt="">
+
+        <!-- data-pris er den pris, JavaScript bruger i filteret. -->
+        <article class="stop-kort" data-pris="35">
+            <h2>Første stop</h2>
+            <p class="bageri-navn">Rondo</p>
+            <p>Pris: 35 kr.</p>
+            <p>BMO-score: 5,3 / 6</p>
+        </article>
+
+        <article class="stop-kort" data-pris="40">
+            <h2>Næste stop</h2>
+            <p class="bageri-navn">Norange</p>
+            <p>Pris: 40 kr.</p>
+            <p>BMO-score: 4,8 / 6</p>
+        </article>
+
+        <p id="ingen-stop" hidden>Ingen bagerier passer til dit budget.</p>
+
+        <button class="del-knap" id="del-knap" type="button">
+            Send turen til en ven <span aria-hidden="true">→</span>
+        </button>
+
+        <!-- Feltet bliver vist, når brugeren trykker på delingsknappen. -->
+        <div id="deling" hidden>
+            <label for="dele-link">Kopier linket til din bolletur</label>
+            <input id="dele-link" type="url" readonly>
+        </div>
+    </main>
+</div>
+
+<script>
+    // Finder de elementer, vi bruger til filter og deling.
+    const prisValg = document.querySelector("#makspris");
+    const stopKort = document.querySelectorAll(".stop-kort");
+    const rute = document.querySelector("#rute");
+    const ingenStop = document.querySelector("#ingen-stop");
+    const delKnap = document.querySelector("#del-knap");
+    const deling = document.querySelector("#deling");
+    const deleLink = document.querySelector("#dele-link");
+
+    function visBolletur() {
+        // Menuens værdi er tekst, så vi laver den om til et tal.
+        const maksPris = Number(prisValg.value);
+        let antalStop = 0;
+
+        for (const kort of stopKort) {
+            // Læser prisen fra data-pris på det kort, vi er nået til.
+            const pris = Number(kort.getAttribute("data-pris"));
+
+            // Viser kortet, hvis prisen er lig med eller under maksprisen.
+            if (pris <= maksPris) {
+                kort.hidden = false;
+                antalStop = antalStop + 1;
+            } else {
+                kort.hidden = true;
+            }
+        }
+
+        // Tegningen vises ved to stop, og beskeden vises ved nul stop.
+        rute.hidden = antalStop < 2;
+        ingenStop.hidden = antalStop > 0;
+    }
+
+    function visDeleLink() {
+        // Bruger sidens adresse og sætter den valgte makspris på linket.
+        const link = new URL(window.location.href);
+        link.search = "";
+        link.searchParams.set("makspris", prisValg.value);
+
+        // Viser linket og markerer teksten, så den kan kopieres.
+        deleLink.value = link.href;
+        deling.hidden = false;
+        deleLink.focus();
+        deleLink.select();
+    }
+
+    // Læser maksprisen, hvis siden er åbnet fra et delt link.
+    const parametre = new URLSearchParams(window.location.search);
+    const prisFraLink = parametre.get("makspris");
+
+    if (["30", "35", "40", "45"].includes(prisFraLink)) {
+        prisValg.value = prisFraLink;
+    }
+
+    // Opdaterer turen og skjuler det gamle link, når prisen ændres.
+    prisValg.addEventListener("change", function () {
+        visBolletur();
+        deling.hidden = true;
+    });
+
+    delKnap.addEventListener("click", visDeleLink);
+
+    // Viser de rigtige stop, når siden åbnes.
+    visBolletur();
+</script>
+</body>
+</html>
