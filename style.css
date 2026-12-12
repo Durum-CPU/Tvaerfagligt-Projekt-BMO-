@@ -1,0 +1,128 @@
+
+/* Generel styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fffefa;
+    font-family: Arial, sans-serif;
+    color: #d97736;
+}
+
+/* Main container */
+
+.bollepas {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 35px 30px;
+}
+
+/* Header og nav */
+
+header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    width: 100%;
+}
+
+/* Main heading */
+
+.intro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.intro h1 {
+    font-family: cursive;
+    font-size: 42px;
+    font-weight: normal;
+}
+
+/* Knapper */
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 14px 20px;
+    border: 5px solid #d97736;
+
+    color: #d97736;
+    text-decoration: none;
+    font-family: cursive;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.button span {
+    font-size: 28px;
+}
+
+.button:hover {
+    background-color: #d97736;
+    color: white;
+}
+
+.button1 {
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #d97736;
+    text-decoration: none;
+    font-family: cursive;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.button1:hover {
+    background-color: #d97736;
+    color: white;
+}
+
+/* Stempel GRID */
+
+.container {
+    background-color: #d97736;
+    height: 350px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    border: 2px solid #d97736;
+    border-radius: 12px;
+    margin-bottom: 60px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    gap: 2em;
+    padding: 2em 3em;
+    justify-content: center;
+}
+
+.grid-item {
+    height: 300px;
+    background-color: #fffefa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-item p {
+    text-transform: uppercase;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
