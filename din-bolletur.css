@@ -1,0 +1,85 @@
+/* Giver siden en cremefarvet baggrund og luft langs kanten. */
+body {
+    margin: 0;
+    padding: 28px 20px;
+    background-color: #f9efdd;
+    color: #382419;
+    font-family: Arial, sans-serif;
+}
+
+/* Holder indholdet midt på skærmen med en maksbre dde på 460 px. */
+.side {
+    max-width: 460px;
+    margin: 0 auto;
+}
+
+/* Logoet og overskrifterne får samme orange farve. */
+.logo,
+h1,
+h2 {
+    color: #e1420c;
+}
+
+.logo {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+h1 {
+    margin: 24px 0 8px;
+    font-size: 38px;
+}
+
+.bydel {
+    margin: 0 0 20px;
+}
+
+select {
+    padding: 6px 8px;
+    font: inherit;
+}
+
+/* Billedet følger indholdets bredde og beholder sine proportioner. */
+.rute-billede {
+    width: 100%;
+    height: auto;
+    margin: 24px 0 8px;
+}
+
+/* Begge stop har samme klasse og får derfor samme design. */
+.stop-kort {
+    margin: 16px 0;
+    padding: 18px 20px;
+    background-color: #fffaf2;
+    border-radius: 22px;
+}
+
+.stop-kort h2 {
+    margin: 0 0 8px;
+}
+
+.stop-kort p {
+    margin: 5px 0;
+}
+
+.bageri-navn {
+    font-weight: bold;
+}
+
+/* Knappen fylder hele bredden under stopkortene. */
+.del-knap {
+    width: 100%;
+    margin-top: 12px;
+    padding: 16px;
+    border: 0;
+    border-radius: 22px;
+    background-color: #e1420c;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+}
+
+.del-knap:disabled {
+    opacity: 0.75;
+}

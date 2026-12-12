@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Din bolletur | Bollepas</title>
+
+    <!-- Henter designet fra vores CSS-fil. -->
+    <link rel="stylesheet" href="din-bolletur.css">
+</head>
+
+<body>
+<div class="side">
+    <header>
+        <p class="logo">Bollepas</p>
+        <h1>Din bolletur</h1>
+        <p class="bydel">Bydel: <strong>Nørrebro</strong></p>
+    </header>
+
+    <main>
+        <!-- for passer til menuens id, så teksten hører til menuen. -->
+        <label for="makspris">Makspris pr. bolle</label>
+        <select id="makspris">
+            <option value="30">30 kr.</option>
+            <option value="35">35 kr.</option>
+            <option value="40">40 kr.</option>
+            <option value="45" selected>45 kr.</option>
+        </select>
+
+        <!-- Tegningen vises, når turen har to stop. -->
+        <img id="rute" class="rute-billede"
+             src="bolletur-rute.png" alt="" hidden>
+
+        <!-- JavaScript indsætter stopkortene her. -->
+        <div id="stop-liste"></div>
+        <p id="tur-besked" role="status"></p>
+
+        <button class="del-knap" id="del-knap" type="button" disabled>
+            Send turen til en ven <span aria-hidden="true">→</span>
+        </button>
+
+        <!-- Feltet bliver synligt, når brugeren trykker på knappen. -->
+        <div id="deling" hidden>
+            <label for="dele-link">Kopier linket til din bolletur</label>
+            <input id="dele-link" type="url" readonly>
+        </div>
+    </main>
+</div>
+
+<script>
+    // Finder de elementer, JavaScript skal bruge på siden.
+    const prisValg = document.querySelector("#makspris");
+    const rute = document.querySelector("#rute");
+    const stopListe = document.querySelector("#stop-liste");
+    const turBesked = document.querySelector("#tur-besked");
+    const delKnap = document.querySelector("#del-knap");
+    const deling = document.querySelector("#deling");
+    const deleLink = document.querySelector("#dele-link");
+
+    // Hjælper os med at finde det nyeste svar, hvis prisen ændres hurtigt.
+    let senesteHentning = 0;
+
+    function lavStopkort(bageri, nummer) {
+        const kort = document.createElement("article");
+        kort.className = "stop-kort";
+
+        const overskrift = document.createElement("h2");
+        if (nummer === 0) {
+            overskrift.textContent = "Første stop";
+        } else {
+            overskrift.textContent = "Næste stop";
+        }
+
+        const navn = document.createElement("p");
+        navn.className = "bageri-navn";
+        navn.textContent = bageri.navn;
+
+        const pris = document.createElement("p");
+        pris.textContent = "Pris: " + bageri.pris + " kr.";
+
+        const score = document.createElement("p");
+        score.textContent = "BMO-score: "
+            + bageri.score.toLocaleString("da-DK") + " / 6";
+
+        // Sætter overskrift, navn, pris og score ind i kortet.
+        kort.append(overskrift, navn, pris, score);
+        return kort;
+    }
+
+    async function visBolletur() {
+        const makspris = prisValg.value;
+        senesteHentning = senesteHentning + 1;
+        const hentning = senesteHentning;
+
+        // Gør siden klar til at vise den nye tur.
+        stopListe.textContent = "";
+        rute.hidden = true;
+        delKnap.disabled = true;
+        deling.hidden = true;
+        turBesked.textContent = "Henter din bolletur ...";
+
+        try {
+            // Express modtager bydel og makspris og finder de stop, der passer.
+            const svar = await fetch(
+                "/api/bagerier?bydel=N%C3%B8rrebro&makspris=" + makspris
+            );
+
+            if (!svar.ok) {
+                throw new Error("Kunne ikke hente bagerierne.");
+            }
+
+            const stop = await svar.json();
+
+            // Hvis brugeren har valgt igen, venter vi på den nyeste tur.
+            if (hentning !== senesteHentning) {
+                return;
+            }
+
+            turBesked.textContent = "";
+
+            if (stop.length === 0) {
+                turBesked.textContent = "Ingen bagerier passer til dit budget.";
+                return;
+            }
+
+            // Laver et kort for hvert stop, serveren har sendt tilbage.
+            for (let i = 0; i < stop.length; i++) {
+                const kort = lavStopkort(stop[i], i);
+                stopListe.append(kort);
+            }
+
+            rute.hidden = stop.length < 2;
+            delKnap.disabled = false;
+        } catch {
+            if (hentning === senesteHentning) {
+                turBesked.textContent = "Kunne ikke hente turen. Prøv at genindlæse siden.";
+            }
+        }
+    }
+
+    function visDeleLink() {
+        // Laver et link tilbage til siden med den valgte makspris.
+        const link = new URL(window.location.href);
+        link.search = "";
+        link.searchParams.set("makspris", prisValg.value);
+
+        deleLink.value = link.href;
+        deling.hidden = false;
+        deleLink.focus();
+        deleLink.select();
+    }
+
+    // Bruger prisen fra linket, hvis den findes blandt menuens valg.
+    const parametre = new URLSearchParams(window.location.search);
+    const prisFraLink = parametre.get("makspris");
+
+    if (["30", "35", "40", "45"].includes(prisFraLink)) {
+        prisValg.value = prisFraLink;
+    }
+
+    prisValg.addEventListener("change", visBolletur);
+    delKnap.addEventListener("click", visDeleLink);
+
+    // Henter den første tur, når siden åbnes.
+    visBolletur();
+</script>
+</body>
+</html>
