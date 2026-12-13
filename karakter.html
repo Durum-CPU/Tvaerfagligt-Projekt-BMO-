@@ -9,6 +9,8 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
+<script src="karakter.js"></script>
+
 <body>
 
     <main class="bollepas">
@@ -17,13 +19,13 @@
 
             <p class="logo"></p>
 
-            <nav class=logo">
+            <nav class="logo">
 
                 <a href="" class="button1">
                     Forside
                 </a>
 
-                <a href="" class="button1">
+                <a href="din-bolletur.html" class="button1">
                     Din Bolletur
                 </a>
 
@@ -43,15 +45,105 @@
                 <h1>Rate din BMO</h1>
             </section>
 
-            <section class="">
+        <section class="rating">
+            <h2>Rate din BMO</h2>
 
-            <div>
+            <label>Bolle</label>
+            <select id="bolle">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
 
-            </div>
+            <label>Ost</label>
+            <select id="ost">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
 
-            </section>
+            <label>Smør</label>
+            <select id="smor">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
 
-        </nav>
+            <button onclick="calculateBMO()">Beregn BMO Score</button>
+
+            <h3 id="result"></h3>
+        </section>
+
+
+        <section class="rating">
+            <h2>Rate KIT-scoren</h2>
+
+            <label>Bolle</label>
+            <select id="kitBolle">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
+
+            <label>Ost</label>
+            <select id="kitOst">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
+
+            <label>Sødt</label>
+            <select id="kitSodt">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
+
+            <label>Smør</label>
+            <select id="kitSmor">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
+
+            <label>Kaffe</label>
+            <select id="kitKaffe">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+            </select>
+
+            <button onclick="calculateKIT()">Beregn KIT Score</button>
+
+            <h3 id="kitResult"></h3>
+        </section>
+
+
+
 
     </main>
 

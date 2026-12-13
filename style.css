@@ -36,12 +36,13 @@ header {
 
 .intro {
     text-align: center;
-    margin-bottom: 45px;
+    margin-bottom: 10px;
 }
 
 .intro h1 {
     font-family: cursive;
-    font-size: 42px;
+    padding: 30px;
+    font-size: 40px;
     font-weight: normal;
 }
 
@@ -57,10 +58,8 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding: 14px 20px;
     border: 5px solid #d97736;
-
     color: #d97736;
     text-decoration: none;
     font-family: cursive;
@@ -96,33 +95,97 @@ header {
 /* Stempel GRID */
 
 .container {
-    background-color: #d97736;
+    background-color: #fffefa;
     height: 350px;
-    overflow-y: auto;
-    overflow-x: hidden;
-    border: 2px solid #d97736;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border: 3px solid #fffefa;
     border-radius: 12px;
     margin-bottom: 60px;
 }
 
 .grid-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
-    gap: 2em;
-    padding: 2em 3em;
-    justify-content: center;
+    display: flex;
+    grid-auto-flow: column;
+    grid-auto-columns: 300px;
+    gap: 5em;
+    padding: 3em 3em;
+    height: 100%;
+    width: max-content;
 }
 
 .grid-item {
-    height: 300px;
-    background-color: #fffefa;
+    width: 250px;
+    height: 250px;
+    flex: 0 0 250px;
+    background-color: #d97738;
+    border-radius: 50%;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
 .grid-item p {
-    text-transform: uppercase;
-    font-family: Arial, sans-serif;
-    font-size: 15px;
+    font-family: cursive, sans-serif;
+    font-size: 21px;
+    color: #fffefa;
+}
+
+/* Rate din BMO */
+
+.rating {
+    font-family: cursive, sans-serif;
+    color: #d97736;
+    background-color: #fffefa;
+    border: 3px solid #d97736;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.rating h2 {
+    font-family: cursive;
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.rating label {
+    font-family: cursive;
+    font-size: 17px;
+}
+
+.rating select {
+    padding: 10px;
+    border: 2px solid #d97736;
+    border-radius: 8px;
+    background-color: #fffefa;
+    color: #d97736;
+    font-size: 16px;
+}
+
+.rating button {
+    background-color: #d97736;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    font-family: cursive;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.rating button:hover {
+    background-color: #b95e27;
+}
+
+.rating h3 {
+    text-align: center;
+    font-family: cursive;
+    margin-top: 10px;
 }
