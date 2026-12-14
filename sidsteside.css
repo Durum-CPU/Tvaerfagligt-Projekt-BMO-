@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap');
 
 
@@ -7,10 +8,9 @@
     box-sizing: border-box;
 }
 
-
+/* GENERELT */
 
 body {
-
     padding: 28px 20px;
     background-image: url("./BMO1.jpg");
     background-size: cover;
@@ -18,32 +18,23 @@ body {
     background-repeat: no-repeat;
     background-attachment: fixed;
     color: #5c1b20;
-    font-family: 'Nunito', sans-serif;
+    font-family: 'Lilita One', cursive;
     min-height: 100vh;
 }
+
 .intro-text {
     color: #ffffff;
 }
 
-
-
-
-
-
-
 /* HOVEDINDHOLD */
 
 .side {
-    .side {
-        width: 80%;
-        max-width: none;
-        min-height: 100vh;
-        margin: 0;
-        padding: 28px 20px;
-        background-color: transparent;
-    }
+    width: 80%;
+    max-width: 1200px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 20px;
 }
-
 
 /* OVERSKRIFT */
 
@@ -65,7 +56,6 @@ body {
 
 /* PROFILCONTAINER */
 
-
 .profile-container {
     width: 90%;
     margin: 0 auto 35px;
@@ -77,11 +67,9 @@ body {
 
 /* OVERSKRIFTER */
 
-
-
 .table-header {
     display: grid;
-    grid-template-columns: 220px 1fr 55px;
+    grid-template-columns: 220px minmax(0, 1fr) 55px;
     gap: 12px;
     padding: 12px 3px;
     border-bottom: 2px solid #d97736;
@@ -96,21 +84,19 @@ body {
 
 /* PROFILRÆKKER */
 
-
 .profile-row {
     display: grid;
-    grid-template-columns: 220px 1fr 55px;
+    grid-template-columns: 220px minmax(0, 1fr) 55px;
     gap: 12px;
     align-items: center;
     padding: 8px 3px;
     border-bottom: 1px solid #6b1f2a;
-    font-family: 'Nunito', sans-serif;
+    font-family: 'Lilita One', cursive;
 }
 
 .profile-row:last-child {
     border-bottom: none;
 }
-
 
 /* PROFILOPLYSNINGER */
 
@@ -119,10 +105,7 @@ body {
     align-items: center;
     gap: 7px;
     min-width: 0;
-
 }
-
-
 
 .profile-text {
     min-width: 0;
@@ -135,13 +118,15 @@ body {
 
 .profile-text p {
     font-size: 20px;
-    font-family: 'Nunito', sans-serif;
+    font-family: 'Lilita One', cursive;
+    overflow-wrap: anywhere;
 }
 
-/* ANMOD-KNAPPER */
+/* ANMODNINGER */
 
 .request-button {
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
     justify-self: center;
     padding: 9px 3px;
     border: 2px solid #d97736;
@@ -174,12 +159,12 @@ body {
 }
 
 /* NAVIGATION */
+
 .bottom-nav {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 3px;
     width: 100%;
-    box-sizing: border-box;
     padding: 12px 3px;
     border: 2px solid #d97736;
     border-radius: 20px;
@@ -209,29 +194,102 @@ body {
 }
 
 /* MOBIL */
-@media (max-width: 360px) {
-    .side {
-        padding: 20px 10px;
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px 8px;
+        background-attachment: scroll;
     }
 
-    .profile-row,
+    .side {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    /* OVERSKRIFT */
+
+    .intro {
+        margin-bottom: 20px;
+    }
+
+    .intro h1 {
+        font-size: 29px;
+    }
+
+    .intro p {
+        font-size: 13px;
+    }
+
+    /* PROFILCONTAINER */
+
+    .profile-container {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 25px;
+    }
+
+    /* GEMME OVERSKRIFTER */
+
     .table-header {
-        grid-template-columns: 1.2fr 1fr 48px;
-        gap: 3px;
+        display: none;
+    }
+
+    /* PROFILRÆKKER */
+
+    .profile-row {
+        grid-template-columns: minmax(0, 1fr) 65px;
+        grid-template-areas:
+            "info info"
+            "request age";
+        gap: 8px;
+        padding: 12px 3px;
+    }
+
+    .profile-info {
+        grid-area: info;
     }
 
     .profile-text h3 {
-        font-size: 11px;
+        font-size: 13px;
     }
 
     .profile-text p {
-        font-size: 9px;
+        font-size: 17px;
     }
+
+    /* ANMODNING */
 
     .request-button {
-        font-size: 10px;
+        grid-area: request;
+        width: 100%;
+        max-width: none;
+        font-size: 14px;
+        padding: 9px 4px;
+    }
+
+    /* ALDER */
+
+    .age {
+        grid-area: age;
+        font-size: 14px;
+        padding: 9px 2px;
+    }
+
+    /* NAVIGATION */
+
+    .bottom-nav {
+        width: 100%;
+        padding: 10px 3px;
+        gap: 2px;
+    }
+
+    .bottom-nav a {
+        font-size: 20px;
+        gap: 4px;
+    }
+
+    .bottom-nav span {
+        font-size: 11px;
     }
 }
-
-
-
