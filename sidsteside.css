@@ -17,9 +17,9 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    color: #5c1b20;
-    font-family: 'Lilita One', cursive;
-    min-height: 100vh;
+    background-color: #fffefa;
+    font-family: "Lilita One", sans-serif, cursive;
+    color: #d97736;
 }
 
 .intro-text {
@@ -83,6 +83,7 @@ body {
 }
 
 /* PROFILRÆKKER */
+
 
 .profile-row {
     display: grid;
@@ -165,6 +166,7 @@ body {
     grid-template-columns: repeat(4, 1fr);
     gap: 3px;
     width: 100%;
+    box-sizing: border-box;
     padding: 12px 3px;
     border: 2px solid #d97736;
     border-radius: 20px;

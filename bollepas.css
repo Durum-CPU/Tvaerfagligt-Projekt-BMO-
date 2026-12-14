@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap');
 
 * {
     margin: 0;
@@ -6,42 +7,68 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #ffecd8;
+    font-family: "Lilita One", sans-serif, cursive;
+    background-color: #fffefa;
     display: flex;
     justify-content: center;
     min-height: 100vh;
 }
 
 .bollepas {
-    background-color: #fffaf3;
+    background-color: #fffefa;
     width: 100%;
     max-width: 430px;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    padding: 35px 30px;
 }
+
+.button1 {
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #d97736;
+    text-decoration: none;
+    font-family: "Lilita One", sans-serif, cursive;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.button1:hover {
+    background-color: #d97736;
+    color: white;
+}
+
 
 header {
-    padding: 25px 24px 10px;
-}
-
-.logo {
-    color: #e87932;
-    font-size: 20px;
-    font-weight: bold;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    width: 100%;
 }
 
 .intro {
     padding: 20px 24px;
+    text-align: center;
 }
 
 h1 {
-    font-size: 42px;
-    color: #e87932;
+    font-size: 40px;
+    color: #d97736;
     font-weight: normal;
+    margin-top:  11px;
     line-height: 1.1;
-    margin-bottom: 15px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 25px;
+    color: #d97736;
+    font-weight: normal;
+    margin-top:  11px;
+    line-height: 1.1;
+    text-align: center;
 }
 
 .description {
@@ -49,6 +76,8 @@ h1 {
     color: #9c785c;
     line-height: 1.5;
     margin-bottom: 20px;
+    text-align: center;
+    margin-top: 20px;
 }
 
 .filters {
@@ -59,27 +88,30 @@ h1 {
 select {
     width: 50%;
     padding: 12px;
-    background-color: white;
-    border: 1px solid #e8cdb5;
+    background-color: fffefa;
+    font-family: "Lilita One", sans-serif;
+    border: 1px solid #d97736;
     border-radius: 25px;
     font-size: 13px;
-    color: #333333;
+    color: #d97736;
     cursor: pointer;
 }
 
 .picture {
     flex: 1;
     position: relative;
-    min-height: 280px;
+    min-height: 350px;
+    margin-top: 30px;
     background-color: #f5e5d5;
     display: flex;
     justify-content: center;
     align-items: center;
     overflow: hidden;
+    border: 5px solid #d97736;
 }
 
 .picture p {
-    color: #ad9178;
+    color: #fffefa;
     font-size: 16px;
 }
 
@@ -98,9 +130,9 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border: 2px solid #e87932;
+    border: 2px solid #d97736;
     padding: 15px;
-    color: #e87932;
+    color: #d97736;
     text-decoration: none;
     font-weight: bold;
     font-size: 16px;
@@ -108,6 +140,6 @@ footer {
 }
 
 .button:hover {
-    background-color: #e87932;
-    color: white;
+    background-color: #d97736;
+    color: #fffefa;
 }
