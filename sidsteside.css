@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+
+    padding: 28px 20px;
+    background-image: url("./BMO1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #5c1b20;
+    font-family: 'Nunito', sans-serif;
+    min-height: 100vh;
+}
+.intro-text {
+    color: #ffffff;
+}
+
+
+
+
+
+
+
+/* HOVEDINDHOLD */
+
+.side {
+    .side {
+        width: 80%;
+        max-width: none;
+        min-height: 100vh;
+        margin: 0;
+        padding: 28px 20px;
+        background-color: transparent;
+    }
+}
+
+
+/* OVERSKRIFT */
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro h1 {
+    color: #d97736;
+    font-size: 38px;
+    margin-bottom: 8px;
+    font-family: 'Lilita One', cursive;
+}
+
+.intro p {
+    font-size: 14px;
+}
+
+/* PROFILCONTAINER */
+
+
+.profile-container {
+    width: 90%;
+    margin: 0 auto 35px;
+    background-color: #fffefa;
+    border: 2px solid #d97736;
+    border-radius: 20px;
+    padding: 12px 8px;
+}
+
+/* OVERSKRIFTER */
+
+
+
+.table-header {
+    display: grid;
+    grid-template-columns: 220px 1fr 55px;
+    gap: 12px;
+    padding: 12px 3px;
+    border-bottom: 2px solid #d97736;
+}
+
+.table-header h2 {
+    color: #d97736;
+    font-size: 15px;
+    text-align: center;
+    font-family: 'Lilita One', cursive;
+}
+
+/* PROFILRÆKKER */
+
+
+.profile-row {
+    display: grid;
+    grid-template-columns: 220px 1fr 55px;
+    gap: 12px;
+    align-items: center;
+    padding: 8px 3px;
+    border-bottom: 1px solid #6b1f2a;
+    font-family: 'Nunito', sans-serif;
+}
+
+.profile-row:last-child {
+    border-bottom: none;
+}
+
+
+/* PROFILOPLYSNINGER */
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+
+}
+
+
+
+.profile-text {
+    min-width: 0;
+}
+
+.profile-text h3 {
+    font-size: 12px;
+    margin-bottom: 3px;
+}
+
+.profile-text p {
+    font-size: 20px;
+    font-family: 'Nunito', sans-serif;
+}
+
+/* ANMOD-KNAPPER */
+
+.request-button {
+    width: 400px;
+    justify-self: center;
+    padding: 9px 3px;
+    border: 2px solid #d97736;
+    border-radius: 20px;
+    background-color: #fffefa;
+    color: #d97736;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: 'Lilita One', cursive;
+}
+
+.request-button.sent {
+    background-color: #d97736;
+    color: white;
+}
+
+/* ALDER */
+
+.age {
+    padding: 9px 2px;
+    border-radius: 20px;
+    background-color: #f8e4d3;
+    color: #d97736;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    white-space: nowrap;
+    font-family: 'Lilita One', cursive;
+}
+
+/* NAVIGATION */
+.bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 3px;
+    border: 2px solid #d97736;
+    border-radius: 20px;
+    font-family: 'Lilita One', cursive;
+}
+
+.bottom-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: #edebeb;
+    text-decoration: none;
+    font-size: 23px;
+    min-width: 0;
+}
+
+.bottom-nav span {
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.bottom-nav a:hover {
+    color: #d97736;
+}
+
+/* MOBIL */
+@media (max-width: 360px) {
+    .side {
+        padding: 20px 10px;
+    }
+
+    .profile-row,
+    .table-header {
+        grid-template-columns: 1.2fr 1fr 48px;
+        gap: 3px;
+    }
+
+    .profile-text h3 {
+        font-size: 11px;
+    }
+
+    .profile-text p {
+        font-size: 9px;
+    }
+
+    .request-button {
+        font-size: 10px;
+    }
+}
+
+
+

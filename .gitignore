@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# WebStorm
+.idea/
+
+# Node.js
+node_modules/
+
+# Environment variables
+.env
