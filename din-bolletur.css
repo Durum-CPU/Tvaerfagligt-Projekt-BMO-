@@ -139,7 +139,7 @@ select {
     border-radius: 10px;
     background-color: #d97736;
     color: white;
-    font-family: cursive;
+    font-family: "Lilita One", sans-serif, cursive;
     font-size: 18px;
     font-weight: bold;
     cursor: pointer;
