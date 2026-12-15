@@ -96,6 +96,31 @@
     pris.addEventListener("change", opdaterTurLinks);
     window.addEventListener("pageshow", opdaterTurLinks);
     opdaterTurLinks();
+    // Henter alle bydele fra serveren.
+    async function hentBydele() {
+        try {
+            const svar = await fetch("/api/bydele");
+            if (!svar.ok) return;
+
+            const bydele = await svar.json();
+            if (bydele.length === 0) return;
+
+            const valgtBydel = bydel.value;
+            const valg = bydele.map(navn => new Option(navn, navn));
+
+            bydel.replaceChildren(...valg);
+
+            if (bydele.includes(valgtBydel)) {
+                bydel.value = valgtBydel;
+            }
+
+            opdaterTurLinks();
+        } catch (fejl) {
+            console.error("Kunne ikke hente bydelene:", fejl);
+        }
+    }
+
+    hentBydele();
 </script>
 </body>
 </html>
