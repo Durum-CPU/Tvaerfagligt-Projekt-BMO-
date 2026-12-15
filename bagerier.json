@@ -1,0 +1,470 @@
+[
+  {
+    "navn": "Lille bakery",
+    "bydel": "Reffen",
+    "pris": 25.0,
+    "score": 4.1
+  },
+  {
+    "navn": "Hart",
+    "bydel": "Frederiksberg",
+    "pris": 28.0,
+    "score": 3.1
+  },
+  {
+    "navn": "Kaffedepartementet",
+    "bydel": "Nordvest",
+    "pris": 35.0,
+    "score": 4.0
+  },
+  {
+    "navn": "Collective bakery",
+    "bydel": "Nørrebro",
+    "pris": 30.0,
+    "score": 5.3
+  },
+  {
+    "navn": "Mirabelle",
+    "bydel": "Nørrebro",
+    "pris": 32.0,
+    "score": 5.0
+  },
+  {
+    "navn": "Benji",
+    "bydel": "Nørrebro",
+    "pris": 30.0,
+    "score": 5.1
+  },
+  {
+    "navn": "Meyers",
+    "bydel": "Nørrebro",
+    "pris": 25.0,
+    "score": 3.4
+  },
+  {
+    "navn": "Bagt",
+    "bydel": "Østerbro",
+    "pris": 22.5,
+    "score": 3.1
+  },
+  {
+    "navn": "Vores brød",
+    "bydel": "Valby",
+    "pris": 25.0,
+    "score": 3.2
+  },
+  {
+    "navn": "Juno",
+    "bydel": "Østerbro",
+    "pris": 35.0,
+    "score": 5.8
+  },
+  {
+    "navn": "Andersen & Maillard",
+    "bydel": "Nørrebro",
+    "pris": 35.0,
+    "score": 5.4
+  },
+  {
+    "navn": "Alice",
+    "bydel": "Amager",
+    "pris": 35.0,
+    "score": 4.8
+  },
+  {
+    "navn": "Andersen Bakery",
+    "bydel": "Amager",
+    "pris": 31.0,
+    "score": 4.4
+  },
+  {
+    "navn": "Original Coffee",
+    "bydel": "Frederiksberg",
+    "pris": 25.0,
+    "score": 4.3
+  },
+  {
+    "navn": "Bageriet B",
+    "bydel": "Nørrebro",
+    "pris": 35.0,
+    "score": 5.0
+  },
+  {
+    "navn": "Flere Fugle",
+    "bydel": "Nordvest",
+    "pris": 33.0,
+    "score": 5.0
+  },
+  {
+    "navn": "Bageriet Brød",
+    "bydel": "Vesterbro",
+    "pris": 27.0,
+    "score": 4.8
+  },
+  {
+    "navn": "Albatross og venner",
+    "bydel": "Indre by",
+    "pris": 34.0,
+    "score": 3.9
+  },
+  {
+    "navn": "Grums",
+    "bydel": "Nørrebro",
+    "pris": 32.0,
+    "score": 5.3
+  },
+  {
+    "navn": "Hahnemanns Køkken",
+    "bydel": "Østerbro",
+    "pris": 36.0,
+    "score": 4.7
+  },
+  {
+    "navn": "Amar",
+    "bydel": "Amager",
+    "pris": 35.0,
+    "score": 3.7
+  },
+  {
+    "navn": "Il Buco",
+    "bydel": "Amager",
+    "pris": 36.0,
+    "score": 5.4
+  },
+  {
+    "navn": "Shabaz",
+    "bydel": "Nørrebro",
+    "pris": 27.0,
+    "score": 3.0
+  },
+  {
+    "navn": "Apotek 57",
+    "bydel": "Indre by",
+    "pris": 45.0,
+    "score": 5.1
+  },
+  {
+    "navn": "RUG",
+    "bydel": "Vesterbro",
+    "pris": 50.0,
+    "score": 4.7
+  },
+  {
+    "navn": "Buka",
+    "bydel": "Indre by",
+    "pris": 30.0,
+    "score": 3.4
+  },
+  {
+    "navn": "Cadence",
+    "bydel": "Vesterbro",
+    "pris": 35.0,
+    "score": 4.8
+  },
+  {
+    "navn": "Darcys kaffe",
+    "bydel": "Nørrebro",
+    "pris": 35.0,
+    "score": 3.8
+  },
+  {
+    "navn": "The Roe Bar",
+    "bydel": "Indre by",
+    "pris": 45.0,
+    "score": 5.2
+  },
+  {
+    "navn": "Ø12",
+    "bydel": "Østerbro",
+    "pris": 62.0,
+    "score": 4.8
+  },
+  {
+    "navn": "7-eleven",
+    "bydel": "Østerbro",
+    "pris": 20.0,
+    "score": 2.4
+  },
+  {
+    "navn": "Sct Peders",
+    "bydel": "Indre by",
+    "pris": 34.0,
+    "score": 2.3
+  },
+  {
+    "navn": "The Artisan",
+    "bydel": "Østerbro",
+    "pris": 38.0,
+    "score": 4.3
+  },
+  {
+    "navn": "Riccos",
+    "bydel": "Nørrebro",
+    "pris": 30.0,
+    "score": 3.0
+  },
+  {
+    "navn": "Skipper Bageri",
+    "bydel": "Østerbro",
+    "pris": 30.0,
+    "score": 5.0
+  },
+  {
+    "navn": "Depanneur",
+    "bydel": "Nørrebro",
+    "pris": 35.0,
+    "score": 5.4
+  },
+  {
+    "navn": "Fovl",
+    "bydel": "Nordvest",
+    "pris": 35.0,
+    "score": 5.3
+  },
+  {
+    "navn": "Skruens",
+    "bydel": "Nordvest",
+    "pris": 30.0,
+    "score": 5.5
+  },
+  {
+    "navn": "Galst",
+    "bydel": "Østerbro",
+    "pris": 35.0,
+    "score": 5.3
+  },
+  {
+    "navn": "Ipsen & Co.",
+    "bydel": "Frederiksberg",
+    "pris": 30.0,
+    "score": 4.3
+  },
+  {
+    "navn": "Dallas Coffee",
+    "bydel": "Østerbro",
+    "pris": 39.0,
+    "score": 5.6
+  },
+  {
+    "navn": "Delambo",
+    "bydel": "Indre by",
+    "pris": 39.0,
+    "score": 4.9
+  },
+  {
+    "navn": "Ard",
+    "bydel": "Frederiksberg",
+    "pris": 23.0,
+    "score": 4.7
+  },
+  {
+    "navn": "Daniali & Schiøtz",
+    "bydel": "Frederiksberg",
+    "pris": 35.0,
+    "score": 4.9
+  },
+  {
+    "navn": "Samvær",
+    "bydel": "Valby",
+    "pris": 30.0,
+    "score": 5.0
+  },
+  {
+    "navn": "Prolog",
+    "bydel": "Østerbro",
+    "pris": 42.0,
+    "score": 5.4
+  },
+  {
+    "navn": "Wild horses",
+    "bydel": "Sydhavn",
+    "pris": 30.0,
+    "score": 4.8
+  },
+  {
+    "navn": "Petrol",
+    "bydel": "Vesterbro",
+    "pris": 30.0,
+    "score": 3.2
+  },
+  {
+    "navn": "Atelier September",
+    "bydel": "Indre by",
+    "pris": 95.0,
+    "score": 5.4
+  },
+  {
+    "navn": "Københavns Bageri",
+    "bydel": "Vesterbro",
+    "pris": 37.0,
+    "score": 5.2
+  },
+  {
+    "navn": "Hiphop café",
+    "bydel": "Vesterbro",
+    "pris": 38.0,
+    "score": 4.5
+  },
+  {
+    "navn": "Kala",
+    "bydel": "Nørrebro",
+    "pris": 40.0,
+    "score": 5.0
+  },
+  {
+    "navn": "Parterre",
+    "bydel": "Christianshavn",
+    "pris": 38.0,
+    "score": 5.1
+  },
+  {
+    "navn": "Sneezing Fruits",
+    "bydel": "Amager",
+    "pris": 44.0,
+    "score": 5.6
+  },
+  {
+    "navn": "Petit Café",
+    "bydel": "Østerbro",
+    "pris": 35.0,
+    "score": 3.0
+  },
+  {
+    "navn": "Orsa Coffee",
+    "bydel": "Vesterbro",
+    "pris": 40.5,
+    "score": 5.0
+  },
+  {
+    "navn": "Sinne Gas",
+    "bydel": "Østerbro",
+    "pris": 35.0,
+    "score": 4.6
+  },
+  {
+    "navn": "Sonny",
+    "bydel": "Indre by",
+    "pris": 40.0,
+    "score": 5.3
+  },
+  {
+    "navn": "Et Cetera",
+    "bydel": "Nørrebro",
+    "pris": 55.0,
+    "score": 4.4
+  },
+  {
+    "navn": "HANS Coffee",
+    "bydel": "Indre by",
+    "pris": 45.0,
+    "score": 4.8
+  },
+  {
+    "navn": "Rondo",
+    "bydel": "Nørrebro",
+    "pris": 35.0,
+    "score": 5.3
+  },
+  {
+    "navn": "Lille Petra",
+    "bydel": "Indre by",
+    "pris": 45.0,
+    "score": 4.0
+  },
+  {
+    "navn": "Yellow Bird Coffee",
+    "bydel": "Amager",
+    "pris": 37.0,
+    "score": 4.3
+  },
+  {
+    "navn": "Fatter og Havmanden",
+    "bydel": "Nørrebro",
+    "pris": 38.0,
+    "score": 4.9
+  },
+  {
+    "navn": "Aurora",
+    "bydel": "Nørrebro",
+    "pris": 35.0,
+    "score": 4.7
+  },
+  {
+    "navn": "Kasada",
+    "bydel": "Amager",
+    "pris": 40.0,
+    "score": 4.8
+  },
+  {
+    "navn": "Planet Nusa",
+    "bydel": "Indre by",
+    "pris": 40.0,
+    "score": 3.5
+  },
+  {
+    "navn": "The Sixteen Twelve",
+    "bydel": "Nørrebro",
+    "pris": 35.0,
+    "score": 4.7
+  },
+  {
+    "navn": "Café Kaf",
+    "bydel": "Nørrebro",
+    "pris": 35.0,
+    "score": 2.5
+  },
+  {
+    "navn": "Café Sandø",
+    "bydel": "Christianshavn",
+    "pris": 45.0,
+    "score": 4.5
+  },
+  {
+    "navn": "Riviera",
+    "bydel": "Indre by",
+    "pris": 45.0,
+    "score": 5.5
+  },
+  {
+    "navn": "Norange",
+    "bydel": "Nørrebro",
+    "pris": 40.0,
+    "score": 4.8
+  },
+  {
+    "navn": "Kismet",
+    "bydel": "Indre by",
+    "pris": 35.0,
+    "score": 5.0
+  },
+  {
+    "navn": "Lele",
+    "bydel": "Østerbro",
+    "pris": 50.0,
+    "score": 5.1
+  },
+  {
+    "navn": "BAFI",
+    "bydel": "Nørrebro",
+    "pris": 48.0,
+    "score": 5.1
+  },
+  {
+    "navn": "Kani",
+    "bydel": "Frederiksberg",
+    "pris": 42.0,
+    "score": 4.1
+  },
+  {
+    "navn": "Kong Hans Bageri",
+    "bydel": "Østerbro",
+    "pris": 38.0,
+    "score": 3.0
+  },
+  {
+    "navn": "Kommuna Coffee x Arturel",
+    "bydel": "Indre by",
+    "pris": 50.0,
+    "score": 3.9
+  }
+]

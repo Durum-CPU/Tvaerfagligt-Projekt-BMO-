@@ -49,22 +49,20 @@
             Find en god bolletur med ost, kaffe og lidt sødt.
         </p>
 
-        <div class="filters">
-
-            <select id="bydel">
-                <option>Nørrebro</option>
-                <option>Vesterbro</option>
-                <option>Østerbro</option>
-                <option>Frederiksberg</option>
+        <form class="filters" id="bolletur-form" action="din-bolletur.html" method="get">
+            <select id="bydel" name="bydel" aria-label="Bydel">
+                <option value="Nørrebro">Nørrebro</option>
+                <option value="Vesterbro">Vesterbro</option>
+                <option value="Østerbro">Østerbro</option>
+                <option value="Frederiksberg">Frederiksberg</option>
             </select>
 
-            <select id="pris">
-                <option>Maks. 45 kr.</option>
-                <option>Maks. 60 kr.</option>
-                <option>Maks. 75 kr.</option>
+            <select id="pris" name="makspris" aria-label="Makspris pr. bolle">
+                <option value="45">Maks. 45 kr.</option>
+                <option value="60">Maks. 60 kr.</option>
+                <option value="75">Maks. 75 kr.</option>
             </select>
-
-        </div>
+        </form>
 
     </section>
 
@@ -74,14 +72,30 @@
 
     <footer>
 
-        <a href="din-bolletur.html" class="button">
-            Find min bolletur
-            <span>→</span>
-        </a>
 
     </footer>
-
+    <button type="submit" form="bolletur-form" class="button">
+        Find min bolletur
+        <span aria-hidden="true">→</span>
+    </button>
 </main>
 
+<script>
+    const bydel = document.querySelector("#bydel");
+    const pris = document.querySelector("#pris");
+    const turLinks = document.querySelectorAll('a[href="din-bolletur.html"]');
+
+    function opdaterTurLinks() {
+        const valg = new URLSearchParams({ bydel: bydel.value, makspris: pris.value });
+        for (const link of turLinks) {
+            link.href = "din-bolletur.html?" + valg;
+        }
+    }
+
+    bydel.addEventListener("change", opdaterTurLinks);
+    pris.addEventListener("change", opdaterTurLinks);
+    window.addEventListener("pageshow", opdaterTurLinks);
+    opdaterTurLinks();
+</script>
 </body>
 </html>
