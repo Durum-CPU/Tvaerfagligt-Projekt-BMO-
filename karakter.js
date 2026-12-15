@@ -57,3 +57,13 @@ function calculateKIT() {
         "Din KIT Score: " + (Math.round(score * 10) / 10).toFixed(1);
 }
 
+
+const bageriValg = document.querySelector("#bageri-valg");
+
+bageriValg.addEventListener("change", function() {
+
+    const valgtBageri = bageriValg.value;
+
+    console.log("Valgt bageri:", valgtBageri);
+
+});

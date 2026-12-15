@@ -56,6 +56,16 @@ header {
     margin: 0 auto;
 }
 
+.navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: max-content;
+}
+
+
 /* Logo og overskrifter */
 
 .logo,
