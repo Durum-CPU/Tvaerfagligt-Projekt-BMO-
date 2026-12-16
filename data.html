@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bollepas | Min BMO data</title>
+
+  <link rel="stylesheet" href="data.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <script src="data.js" defer></script>
+</head>
+
+<body>
+
+<main class="container">
+
+  <header>
+    <p class="logo"></p>
+
+    <nav class="navigation">
+
+      <a href="bollepas.html" class="button1">
+        Forside</a>
+
+      <a href="din-bolletur.html" class="button1">
+        Din BMO tur</a>
+
+      <a href="index.html" class="button1">
+        Mit BMO pas</a>
+
+      <a href="data.html" class="button1">
+        Din BMO data</a>
+
+      <a href="sidste-side.html" class="button1">
+         Din BMO ven</a>
+
+    </nav>
+  </header>
+
+  <section class="intro">
+    <h1>Din BMO data</h1>
+    <p>Statistik, analyser og overblik over BMO-universet</p>
+  </section>
+
+  <!-- STATISTICS -->
+
+  <section class="statistics">
+
+    <div class="stat-card">
+      <h2>9</h2>
+      <p>Besøgte steder</p>
+    </div>
+
+    <div class="stat-card">
+      <h2>92</h2>
+      <p>Mangler at besøge</p>
+    </div>
+
+    <div class="stat-card">
+      <h2>8,9%</h2>
+      <p>Progression</p>
+    </div>
+
+    <div class="stat-card">
+      <h2>101</h2>
+      <p>Samlede steder</p>
+    </div>
+
+  </section>
+
+  <!-- Din BMO data -->
+
+  <section class="chart-section">
+    <h2>Min BMO rejse</h2>
+
+    <div class="chart-container">
+      <canvas id="progressChart"></canvas>
+    </div>
+  </section>
+
+  <!-- Geografi -->
+
+  <section class="chart-section">
+    <h2>Hvor er BMO-stederne placeret?</h2>
+
+    <div class="chart-container">
+      <canvas id="areaChart"></canvas>
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>

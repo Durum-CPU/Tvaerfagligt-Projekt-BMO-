@@ -38,8 +38,9 @@ header {
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     gap: 20px;
-    width: max-content;
+    width: 100%;
 }
 
 /* Main heading */
